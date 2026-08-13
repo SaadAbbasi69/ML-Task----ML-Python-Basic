@@ -1,0 +1,5 @@
+,WorkingHours,TrainingHours,ExperienceYears,PerformanceScore
+WorkingHours,1.0,0.071,-0.017,0.419
+TrainingHours,0.071,1.0,-0.086,0.429
+ExperienceYears,-0.017,-0.086,1.0,0.537
+PerformanceScore,0.419,0.429,0.537,1.0
